@@ -1,6 +1,8 @@
 This repository contains code to train state-of-the-art cardiac segmentation models as described in this paper : 
 
-An efficient approach for cardiovascular segmentation using guided optimized phase stretch transform and improved mask R-CNN-based CapsuleNet.
+"An efficient approach for cardiovascular segmentation using guided optimized phase stretch transform and improved mask R-CNN-based CapsuleNet."
+
+https://www.sciencedirect.com/science/article/abs/pii/S1746809426025656
 
 The datasets used for experimental evaluations :
 
@@ -10,14 +12,12 @@ The CTA dataset https://www.sciencedirect.com/science/article/abs/pii/S089561112
 
 If you find this code helpful in your research please cite the following paper:
 
-https://www.sciencedirect.com/science/article/abs/pii/S1746809426025656
-
 
 @article{F.Sadouk et al.,
 
   title={An efficient approach for cardiovascular segmentation using guided optimized phase stretch transform and improved 
 	
-	mask R-CNN-based CapsuleNet},
+  mask R-CNN-based CapsuleNet},
 	
   author={Sadouk, Fadoua and Tairi, Hamid and Aherrahrou, Noura},
 	
