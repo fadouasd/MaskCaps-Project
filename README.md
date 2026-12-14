@@ -13,11 +13,11 @@ The CTA dataset https://www.sciencedirect.com/science/article/abs/pii/S089561112
 If you find this code helpful in your research please cite the following paper:
 
 
-@article{F.Sadouk et al.,
+@article {F. Sadouk et al.,
 
   title={An efficient approach for cardiovascular segmentation using guided optimized phase stretch transform and improved mask R-CNN-based CapsuleNet},
 	
-  author={Sadouk, Fadoua and Tairi, Hamid and Aherrahrou, Noura},
+  author={ Fadoua Sadouk, Hamid Tairi,  Noura Aherrahrou },
 	
   journal={Biomedical Signal Processing and Control},
 	
