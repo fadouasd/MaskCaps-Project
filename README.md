@@ -4,7 +4,7 @@ This repository contains code to train state-of-the-art cardiac segmentation mod
 
 https://www.sciencedirect.com/science/article/abs/pii/S1746809426025656
 
-Datasets used for experimental evaluations :
+Datasets for experimental evaluations :
 
 The ACDC dataset https://ieeexplore.ieee.org/document/8360453, comes from the University Hospital of Dijon and was obtained from the MICCAI 2017 Automated Cardiac Diagnosis Challenge. This dataset comprises 150 examinations, ranging from the training dataset, which contains 100 patients to the testing dataset composed of 50 patients. 
 
