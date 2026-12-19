@@ -8,7 +8,7 @@ Datasets for experimental evaluations :
 
 The ACDC dataset https://ieeexplore.ieee.org/document/8360453, comes from the University Hospital of Dijon and was obtained from the MICCAI 2017 Automated Cardiac Diagnosis Challenge. This dataset comprises 150 examinations, ranging from the training dataset, which contains 100 patients to the testing dataset composed of 50 patients. 
 
-The CTA dataset https://www.sciencedirect.com/science/article/abs/pii/S0895611123001052, comprises 1,000 3D coronary computed tomography angiography images, collected at Guangdong Provincial People’s Hospital (2012–2018) using a Siemens 128-slice CT scanner. It includes 414 female and 586 male patients. 
+The ImageCAS (CTA) dataset https://www.sciencedirect.com/science/article/abs/pii/S0895611123001052, comprises 1,000 3D coronary computed tomography angiography images, collected at Guangdong Provincial People’s Hospital (2012–2018) using a Siemens 128-slice CT scanner. It includes 414 female and 586 male patients. 
 
 If you find this code helpful in your research please cite the following paper:
 
